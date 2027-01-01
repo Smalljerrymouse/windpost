@@ -1,0 +1,25 @@
+# Godot 4 generated cache & local state
+.godot/
+.import/
+*.translation
+export_presets.cfg
+override.cfg
+
+# Compiled binaries & large release media (upload via GitHub Releases instead!)
+*.apk
+*.aab
+*.exe
+*.pck
+*.idsig
+*.keystore
+*.jks
+*.mp4
+*.zip
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*.log
